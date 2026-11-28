@@ -244,7 +244,7 @@ export function HeroSection({ bio }: HeroSectionProps) {
             className="text-[20px] sm:text-[23px] font-bold uppercase tracking-[0.2em]"
             style={{ color: "var(--hero-name-color)" }}
           >
-            Tom Nguyen
+            Tommy Nguyen
           </p>
           <p
             className="text-[26px] sm:text-[32px] font-bold"
